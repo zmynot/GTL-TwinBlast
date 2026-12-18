@@ -1,0 +1,15 @@
+AL recipe=gtceu:electric_blast_furnace/blast_aluminium eu=120 duration=884 data={ebf_temp:1700s} inputs={com.gregtechceu.gtceu.api.capability.recipe.ItemRecipeCapability@2e349cf2=>[Content{content=com.gregtechceu.gtceu.api.recipe.ingredient.SizedIngredient@1f, chance=10000, maxChance=10000, tierChanceBoost=0, slotName='null', uiName='null'}, Content{content=com.gregtechceu.gtceu.api.recipe.ingredient.IntCircuitIngredient@592fbdda, chance=0, maxChance=10000, tierChanceBoost=0, slotName='null', uiName='null'}]}
+AL t=80 formed=true volts=128 energy=2048 state=IDLE progress=0/0 output=0 air
+AL t=120 formed=true volts=128 energy=2048 state=IDLE progress=0/0 output=0 air
+AL t=160 formed=true volts=128 energy=2048 state=WORKING progress=17/442 output=0 air
+AL t=200 formed=true volts=128 energy=2048 state=WORKING progress=57/442 output=0 air
+AL t=240 formed=true volts=128 energy=2048 state=WORKING progress=97/442 output=0 air
+AL t=280 formed=true volts=128 energy=2048 state=WORKING progress=137/442 output=0 air
+AL t=320 formed=true volts=128 energy=2048 state=WORKING progress=177/442 output=0 air
+AL t=360 formed=true volts=128 energy=2048 state=WORKING progress=217/442 output=0 air
+AL t=400 formed=true volts=128 energy=2048 state=WORKING progress=257/442 output=0 air
+AL t=440 formed=true volts=128 energy=2048 state=WORKING progress=297/442 output=0 air
+AL t=480 formed=true volts=128 energy=2048 state=WORKING progress=337/442 output=0 air
+AL t=520 formed=true volts=128 energy=2048 state=WORKING progress=377/442 output=0 air
+AL t=560 formed=true volts=128 energy=2048 state=WORKING progress=417/442 output=0 air
+AL t=600 formed=true volts=128 energy=2048 state=WORKING progress=15/442 output=1 aluminium_ingot

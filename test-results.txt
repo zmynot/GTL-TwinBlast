@@ -1,0 +1,34 @@
+SHA256 f2ea10875ad79faf280c811f89dae153d997bb54e93f37b60769983a16e926d2
+CHECK screen=net.minecraft.client.gui.screens.TitleScreen@414faf2c
+CHECK create
+CHECK recipe Optional[net.minecraft.world.item.crafting.ShapedRecipe@1ff93d40]
+CHECK layout=standard
+CHECK preview={Block{gtceu:cupronickel_coil_block}=26, Block{gtceu:heatproof_machine_casing}=19, Block{gtceu:maintenance_hatch}=1, Block{gtceu:mv_energy_input_hatch}=2, Block{gtceu:mv_input_bus}=1, Block{gtceu:mv_input_hatch}=2, Block{gtceu:mv_muffler_hatch}=2, Block{gtceu:mv_output_bus}=1, Block{gtceu:mv_output_hatch}=1, Block{minecraft:air}=4, Block{twinblast:twin_blast_furnace}=1}
+CHECK preview={Block{gtceu:cupronickel_coil_block}=26, Block{gtceu:heatproof_machine_casing}=21, Block{gtceu:luv_dual_input_hatch}=1, Block{gtceu:luv_dual_output_hatch}=1, Block{gtceu:maintenance_hatch}=1, Block{gtceu:mv_energy_input_hatch}=2, Block{gtceu:mv_input_hatch}=1, Block{gtceu:mv_muffler_hatch}=2, Block{minecraft:air}=4, Block{twinblast:twin_blast_furnace}=1}
+CHECK auto=true facing=north
+CHECK formed=true check=true err=null tier=0
+CHECK tier=3 power=512 x 1 oc=512 match=true data={ebf_temp:1700}
+CHECK low temp=1700 result=600 ticks 264 EU/t
+CHECK low temp=9000 result=null
+CHECK oxygen=0 result=1200 ticks 2 lanes 264 EU/t
+CHECK tier=3 power=512 x 1 oc=512 match=true data={ebf_temp:1700}
+CHECK oxygen=299 result=1200 ticks 2 lanes 264 EU/t
+CHECK tier=3 power=512 x 1 oc=512 match=true data={ebf_temp:1700}
+CHECK io=true true output=2 gold_ingot
+CHECK remaining=0
+CHECK oxygen=300 result=600 ticks 2 lanes 264 EU/t
+CHECK layout=dual
+CHECK preview={Block{gtceu:cupronickel_coil_block}=26, Block{gtceu:heatproof_machine_casing}=19, Block{gtceu:maintenance_hatch}=1, Block{gtceu:mv_energy_input_hatch}=2, Block{gtceu:mv_input_bus}=1, Block{gtceu:mv_input_hatch}=2, Block{gtceu:mv_muffler_hatch}=2, Block{gtceu:mv_output_bus}=1, Block{gtceu:mv_output_hatch}=1, Block{minecraft:air}=4, Block{twinblast:twin_blast_furnace}=1}
+CHECK preview={Block{gtceu:cupronickel_coil_block}=26, Block{gtceu:heatproof_machine_casing}=21, Block{gtceu:luv_dual_input_hatch}=1, Block{gtceu:luv_dual_output_hatch}=1, Block{gtceu:maintenance_hatch}=1, Block{gtceu:mv_energy_input_hatch}=2, Block{gtceu:mv_input_hatch}=1, Block{gtceu:mv_muffler_hatch}=2, Block{minecraft:air}=4, Block{twinblast:twin_blast_furnace}=1}
+CHECK auto=true facing=north
+CHECK formed=true check=true err=null tier=0
+CHECK tier=3 power=512 x 1 oc=512 match=true data={ebf_temp:1700}
+CHECK low temp=1700 result=600 ticks 264 EU/t
+CHECK low temp=9000 result=null
+CHECK oxygen=0 result=1200 ticks 2 lanes 264 EU/t
+CHECK tier=3 power=512 x 1 oc=512 match=true data={ebf_temp:1700}
+CHECK oxygen=299 result=1200 ticks 2 lanes 264 EU/t
+CHECK tier=3 power=512 x 1 oc=512 match=true data={ebf_temp:1700}
+CHECK io=true true output=2 gold_ingot
+CHECK remaining=0
+CHECK oxygen=300 result=600 ticks 2 lanes 264 EU/t
