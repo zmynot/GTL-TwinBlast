@@ -6,7 +6,7 @@
 
 **Minecraft 1.20.1 · Forge 47.3.7 · GTCEu 1.4.4 · 当前版本 v1.3.0**
 
-[下载模组 JAR](https://raw.githubusercontent.com/zmynot/GTL-TwinBlast/main/dist/twinblast-1.3.0.jar) · [搭建图与配方](使用说明.md) · [历史版本](https://github.com/zmynot/GTL-TwinBlast/tags) · [反馈问题](https://github.com/zmynot/GTL-TwinBlast/issues)
+[下载模组 JAR](https://github.com/zmynot/GTL-TwinBlast/releases/download/v1.3.0/twinblast-1.3.0.jar) · [搭建图与配方](使用说明.md) · [历史版本](https://github.com/zmynot/GTL-TwinBlast/releases) · [反馈问题](https://github.com/zmynot/GTL-TwinBlast/issues)
 
 ## 功能目录
 
@@ -47,10 +47,10 @@
 
 | 版本 | 主要变化 |
 |---|---|
-| [v1.3.0](TwinBlast-1.3.0.zip) | 基础双并行、线圈并行上限、无损超频，以及电路和流体显示 |
-| [v1.2.1](TwinBlast-1.2.1.zip) | 修正单路功耗和待机搜索 |
-| [v1.2.0](TwinBlast-1.2.0.zip) | 炉身缩至四层，降低造价，统一供氧加速倍率 |
-| [v1.1.0](TwinBlast-1.1.0.zip) | 顶部供氧、侧面供电及总成支持 |
-| [v1.0.0](TwinBlast-1.0.0.zip) | 双膛高炉初版 |
+| [v1.3.0](https://github.com/zmynot/GTL-TwinBlast/releases/tag/v1.3.0) | 基础双并行、线圈并行上限、无损超频，以及电路和流体显示 |
+| [v1.2.1](https://github.com/zmynot/GTL-TwinBlast/releases/tag/v1.2.1) | 修正单路功耗和待机搜索 |
+| [v1.2.0](https://github.com/zmynot/GTL-TwinBlast/releases/tag/v1.2.0) | 炉身缩至四层，降低造价，统一供氧加速倍率 |
+| [v1.1.0](https://github.com/zmynot/GTL-TwinBlast/releases/tag/v1.1.0) | 顶部供氧、侧面供电及总成支持 |
+| [v1.0.0](https://github.com/zmynot/GTL-TwinBlast/releases/tag/v1.0.0) | 双膛高炉初版 |
 
 v1.0.0 至 v1.2.1 仅保留发布包和随附资料，从 v1.3.0 开始保存源码。[测试记录](test-1.3.0.txt)来自独立测试环境。反馈问题时，请附上模组版本、主机界面和 JEI 配方截图，联机时也请注明房主的整合包版本。
