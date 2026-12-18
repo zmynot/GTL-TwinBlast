@@ -1,0 +1,11 @@
+{
+  "block.twinblast.twin_blast_furnace": "加压式双膛电力高炉",
+  "twinblast.lanes": "基础 2 并行，白铜上限 8，坎塔尔 16，镍铬 32，此后逐级翻倍。",
+  "twinblast.gas": "供氧 10 mB/s 额外提速 2 倍。按 JEI 设置电路，工艺气体需另供。",
+  "twinblast.cost": "每两路一份功率，优先并行。无损超频每级 4 倍功率、4 倍速度。",
+  "twinblast.extra": "底座可增设物品总线、流体仓或总成，各等级通用。10 个替换位至少保留 3 个外壳，维护仓占 1 位。",
+  "twinblast.top": "炉顶中央放流体输入仓供氧，左右消声仓朝上。底座两侧各放 1 个能源仓。",
+  "twinblast.status": "电路 %s  ·  并行 %s/%s",
+  "twinblast.empty": "流体输入仓为空",
+  "twinblast.fluid": "%s  %s mB"
+}

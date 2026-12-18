@@ -1,0 +1,56 @@
+SHA256 bef1dd8957696de5090e5dd1d28cebaf3383ddeb61aca758333dcf1b2981ed42
+UI 0 t=100 [Circuit [9]  ��  Parallel 0/8, Oxygen Gas  8000 mB]
+UI 1 t=100 [Circuit [9]  ��  Parallel 0/8, Oxygen Gas  8000 mB]
+UI 2 t=100 [Circuit [9]  ��  Parallel 0/8, Oxygen Gas  8000 mB]
+UI 3 t=100 [Circuit [9]  ��  Parallel 0/16, Oxygen Gas  8000 mB]
+UI 4 t=100 [Circuit [9]  ��  Parallel 0/32, Oxygen Gas  8000 mB]
+RUN 0 t=120 formed=true volts=128 state=IDLE progress=0/0 N=0 out=0 air none
+RUN 1 t=120 formed=true volts=512 state=IDLE progress=0/0 N=0 out=0 air none
+RUN 2 t=120 formed=true volts=2048 state=IDLE progress=0/0 N=0 out=0 air none
+RUN 3 t=120 formed=true volts=2048 state=IDLE progress=0/0 N=0 out=0 air none
+RUN 4 t=120 formed=true volts=2048 state=IDLE progress=0/0 N=0 out=0 air none
+UI 0 t=160 [Circuit [1]  ��  Parallel 2/8, Oxygen Gas  7779 mB]
+RUN 0 t=160 formed=true volts=128 state=WORKING progress=25/442 N=0 out=0 air gtceu:electric_blast_furnace/blast_aluminium x2 EU=120
+UI 1 t=160 [Circuit [2]  ��  Parallel 0/8, Oxygen Gas  8000 mB]
+RUN 1 t=160 formed=true volts=512 state=IDLE progress=0/0 N=0 out=0 air none
+UI 2 t=160 [Circuit [2]  ��  Parallel 0/8, Oxygen Gas  8000 mB]
+RUN 2 t=160 formed=true volts=2048 state=IDLE progress=0/0 N=0 out=0 air none
+UI 3 t=160 [Circuit [2]  ��  Parallel 0/16, Oxygen Gas  8000 mB]
+RUN 3 t=160 formed=true volts=2048 state=IDLE progress=0/0 N=0 out=0 air none
+UI 4 t=160 [Circuit [2]  ��  Parallel 0/32, Oxygen Gas  8000 mB]
+RUN 4 t=160 formed=true volts=2048 state=IDLE progress=0/0 N=0 out=0 air none
+UI 0 t=180 [Circuit [1]  ��  Parallel 2/8, Oxygen Gas  7779 mB, Nitrogen Gas  8000 mB]
+UI 1 t=180 [Circuit [2]  ��  Parallel 0/8, Nitrogen Gas  8000 mB, Oxygen Gas  8000 mB]
+UI 2 t=180 [Circuit [2]  ��  Parallel 0/8, Oxygen Gas  8000 mB, Nitrogen Gas  8000 mB]
+UI 3 t=180 [Circuit [2]  ��  Parallel 0/16, Oxygen Gas  8000 mB, Nitrogen Gas  16000 mB]
+UI 4 t=180 [Circuit [2]  ��  Parallel 0/32, Nitrogen Gas  32000 mB, Oxygen Gas  8000 mB]
+UI 0 t=200 [Circuit [1]  ��  Parallel 2/8, Oxygen Gas  7779 mB, Nitrogen Gas  8000 mB]
+RUN 0 t=200 formed=true volts=128 state=WORKING progress=65/442 N=8000 out=0 air gtceu:electric_blast_furnace/blast_aluminium x2 EU=120
+UI 1 t=200 [Circuit [2]  ��  Parallel 8/8, Oxygen Gas  7852 mB]
+RUN 1 t=200 formed=true volts=512 state=WORKING progress=16/296 N=0 out=0 air gtceu:electric_blast_furnace/blast_aluminium_gas x8 EU=480
+UI 2 t=200 [Circuit [2]  ��  Parallel 8/8, Oxygen Gas  7963 mB]
+RUN 2 t=200 formed=true volts=2048 state=WORKING progress=18/74 N=0 out=0 air gtceu:electric_blast_furnace/blast_aluminium_gas x8 EU=1920
+UI 3 t=200 [Circuit [2]  ��  Parallel 16/16, Oxygen Gas  7852 mB]
+RUN 3 t=200 formed=true volts=2048 state=WORKING progress=16/296 N=0 out=0 air gtceu:electric_blast_furnace/blast_aluminium_gas x16 EU=960
+UI 4 t=200 [Circuit [2]  ��  Parallel 32/32, Oxygen Gas  7852 mB]
+RUN 4 t=200 formed=true volts=2048 state=WORKING progress=15/296 N=0 out=0 air gtceu:electric_blast_furnace/blast_aluminium_gas x32 EU=1920
+RUN 0 t=280 formed=true volts=128 state=WORKING progress=145/442 N=8000 out=0 air gtceu:electric_blast_furnace/blast_aluminium x2 EU=120
+RUN 1 t=280 formed=true volts=512 state=WORKING progress=96/296 N=0 out=0 air gtceu:electric_blast_furnace/blast_aluminium_gas x8 EU=480
+RUN 2 t=280 formed=true volts=2048 state=IDLE progress=0/0 N=0 out=8 aluminium_ingot none
+RUN 3 t=280 formed=true volts=2048 state=WORKING progress=96/296 N=0 out=0 air gtceu:electric_blast_furnace/blast_aluminium_gas x16 EU=960
+RUN 4 t=280 formed=true volts=2048 state=WORKING progress=95/296 N=0 out=0 air gtceu:electric_blast_furnace/blast_aluminium_gas x32 EU=1920
+RUN 0 t=360 formed=true volts=128 state=WORKING progress=225/442 N=8000 out=0 air gtceu:electric_blast_furnace/blast_aluminium x2 EU=120
+RUN 1 t=360 formed=true volts=512 state=WORKING progress=176/296 N=0 out=0 air gtceu:electric_blast_furnace/blast_aluminium_gas x8 EU=480
+RUN 2 t=360 formed=true volts=2048 state=IDLE progress=0/0 N=0 out=8 aluminium_ingot none
+RUN 3 t=360 formed=true volts=2048 state=WORKING progress=176/296 N=0 out=0 air gtceu:electric_blast_furnace/blast_aluminium_gas x16 EU=960
+RUN 4 t=360 formed=true volts=2048 state=WORKING progress=175/296 N=0 out=0 air gtceu:electric_blast_furnace/blast_aluminium_gas x32 EU=1920
+RUN 0 t=480 formed=true volts=128 state=WORKING progress=345/442 N=8000 out=0 air gtceu:electric_blast_furnace/blast_aluminium x2 EU=120
+RUN 1 t=480 formed=true volts=512 state=IDLE progress=0/0 N=0 out=8 aluminium_ingot gtceu:electric_blast_furnace/blast_aluminium_gas x8 EU=480
+RUN 2 t=480 formed=true volts=2048 state=IDLE progress=0/0 N=0 out=8 aluminium_ingot none
+RUN 3 t=480 formed=true volts=2048 state=IDLE progress=0/0 N=0 out=16 aluminium_ingot gtceu:electric_blast_furnace/blast_aluminium_gas x16 EU=960
+RUN 4 t=480 formed=true volts=2048 state=WORKING progress=295/296 N=0 out=0 air gtceu:electric_blast_furnace/blast_aluminium_gas x32 EU=1920
+RUN 0 t=600 formed=true volts=128 state=WORKING progress=23/442 N=8000 out=2 aluminium_ingot gtceu:electric_blast_furnace/blast_aluminium x2 EU=120
+RUN 1 t=600 formed=true volts=512 state=IDLE progress=0/0 N=0 out=8 aluminium_ingot none
+RUN 2 t=600 formed=true volts=2048 state=IDLE progress=0/0 N=0 out=8 aluminium_ingot none
+RUN 3 t=600 formed=true volts=2048 state=IDLE progress=0/0 N=0 out=16 aluminium_ingot none
+RUN 4 t=600 formed=true volts=2048 state=IDLE progress=0/0 N=0 out=32 aluminium_ingot none

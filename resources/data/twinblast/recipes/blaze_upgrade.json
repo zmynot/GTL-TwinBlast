@@ -1,0 +1,35 @@
+{
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "type": "forge:item_exists",
+          "item": "gtceu:blaze_blast_furnace"
+        }
+      ],
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "DCD",
+          "CAC",
+          "DCD"
+        ],
+        "key": {
+          "A": {
+            "item": "twinblast:twin_blast_furnace"
+          },
+          "C": {
+            "item": "gtceu:iv_field_generator"
+          },
+          "D": {
+            "item": "gtlcore:blaze_blast_furnace_casing"
+          }
+        },
+        "result": {
+          "item": "gtceu:blaze_blast_furnace"
+        }
+      }
+    }
+  ]
+}

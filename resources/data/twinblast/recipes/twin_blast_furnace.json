@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MCM",
+    " B ",
+    " IP"
+  ],
+  "key": {
+    "M": {
+      "item": "gtceu:mv_electric_motor"
+    },
+    "C": {
+      "item": "gtceu:mv_compressor"
+    },
+    "B": {
+      "item": "gtceu:electric_blast_furnace"
+    },
+    "P": {
+      "item": "gtceu:mv_electric_pump"
+    },
+    "I": {
+      "tag": "gtceu:circuits/mv"
+    }
+  },
+  "result": {
+    "item": "twinblast:twin_blast_furnace"
+  }
+}

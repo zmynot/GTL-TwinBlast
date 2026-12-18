@@ -1,0 +1,11 @@
+{
+  "block.twinblast.twin_blast_furnace": "Pressurized Twin Blast Furnace",
+  "twinblast.lanes": "Base 2 lanes. Limits: Cupronickel 8, Kanthal 16, Nichrome 32, doubling per tier.",
+  "twinblast.gas": "Oxygen at 10 mB/s doubles speed. Supply recipe gas and circuit separately.",
+  "twinblast.cost": "One power unit per pair. Parallel first, then 4x power for 4x speed.",
+  "twinblast.extra": "Base: extra buses, fluid or dual hatches of any tier. Keep 3 of 10 flexible positions as casings. Maintenance uses 1.",
+  "twinblast.top": "Top center: oxygen input between two upward mufflers. One energy hatch on each side of the base.",
+  "twinblast.status": "Circuit %s  ·  Parallel %s/%s",
+  "twinblast.empty": "Fluid inputs empty",
+  "twinblast.fluid": "%s  %s mB"
+}
